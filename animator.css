@@ -255,20 +255,6 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
 }
 .game-button:hover { background: #3a3a5e; }
 
-.game-info {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  z-index: 2;
-  width: min(320px, calc(100% - 24px));
-  padding: 8px 12px;
-  border: 1px solid #3a3a5e;
-  border-radius: 4px;
-  background: rgba(26, 26, 46, 0.9);
-  color: #d4c5a0;
-  font-size: 13px;
-}
-
 /* Button that reveals the code column again when it is hidden. */
 .reveal-code {
   position: absolute;
